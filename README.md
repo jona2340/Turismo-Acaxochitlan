@@ -1,16 +1,23 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Sitio web para el turismo en Acaxochitla
 
-Currently, two official plugins are available:
+pagina relacionada al turismo en Acaxochitla manejando diferentes secciones para el un manejo optimo de UI Y UX, asi como el manejo de usuarios y guias para una mejor administracion de diferentes partes asi como la retroalimentacion de la pagina gracias a la participacion de los guian haciendo mas facil y agregando mas informacion interesante para los turitas.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Contenido
 
-## Expanding the ESLint configuration
+el proyecto contiene:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Turistas
+- Guias
+
+
+## Tecnologia usada
+
+**Client:** React, Java Script
+
+**Server:** Node, Express
+
+**Estilo:** Taildwind
+
